@@ -1,6 +1,6 @@
 {
   "schema": "review-map-6",
-  "generatedAt": "2026-11-29T13:12:31.981Z",
+  "generatedAt": "2026-11-29T21:21:27.664Z",
   "analyticsReady": true,
   "target": 4.8,
   "points": [
@@ -12,7 +12,7 @@
       "reviewCount": 12,
       "new7": 0,
       "new30": 1,
-      "new90": 8,
+      "new90": 6,
       "below5_7": 0,
       "below5_30": 0,
       "below5_90": 0,
@@ -22,13 +22,13 @@
       "lowNo": 0,
       "noReply7": 0,
       "noReply30": 1,
-      "noReply90": 8,
+      "noReply90": 6,
       "undatedReviews": 0,
       "futureDatedReviews": 0,
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-11-16",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 13,
+      "lastReviewAgeDays": 14,
       "trend7": {
         "available": true,
         "days": 7,
@@ -41,7 +41,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.7,
         "ratingDelta": 0,
         "reviewDelta": 1,
@@ -54,12 +54,13 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 3,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 5,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
         "Разобрать причины рейтинга ниже цели 4.8★.",
-        "Закрыть свежие отзывы без ответа."
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.532677,
@@ -67,8 +68,8 @@
       ],
       "region": "moscow",
       "band": "yellow",
-      "signal": "Рейтинг 4.7 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "203089861865",
@@ -94,7 +95,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-11-27",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 2,
+      "lastReviewAgeDays": 3,
       "trend7": {
         "available": true,
         "days": 7,
@@ -107,7 +108,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 5,
         "ratingDelta": 0,
         "reviewDelta": 3,
@@ -120,11 +121,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 2,
-      "attentionLevel": "normal",
-      "attentionLabel": "Норма",
+      "attentionScore": 4,
+      "attentionLevel": "watch",
+      "attentionLabel": "Наблюдать",
       "recommendations": [
-        "Закрыть свежие отзывы без ответа."
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.648028,
@@ -132,8 +134,8 @@
       ],
       "region": "moscow",
       "band": "green",
-      "signal": "4 без ответа за 30 дней",
-      "action": "Ответить на свежие отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "26673303045",
@@ -159,7 +161,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-11-19",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 10,
+      "lastReviewAgeDays": 11,
       "trend7": {
         "available": true,
         "days": 7,
@@ -172,141 +174,10 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.6,
         "ratingDelta": 0.1,
         "reviewDelta": 15,
-        "approximate": false
-      },
-      "trend90": {
-        "available": false,
-        "days": 90,
-        "since": "2026-10-15"
-      },
-      "ratingHistorySince": "2026-10-15",
-      "attention": true,
-      "attentionScore": 4,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
-      "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★.",
-        "Закрыть свежие отзывы без ответа."
-      ],
-      "coordinates": [
-        37.570525,
-        55.919487
-      ],
-      "region": "moscow",
-      "band": "yellow",
-      "signal": "Рейтинг 4.7 ниже 4.8",
-      "action": "Посмотреть отзывы"
-    },
-    {
-      "id": "234135876724",
-      "name": "Вёшки 2",
-      "active": true,
-      "rating": 5,
-      "reviewCount": 50,
-      "new7": 0,
-      "new30": 5,
-      "new90": 19,
-      "below5_7": 0,
-      "below5_30": 0,
-      "below5_90": 0,
-      "low7": 0,
-      "low30": 0,
-      "low90": 0,
-      "lowNo": 1,
-      "noReply7": 0,
-      "noReply30": 5,
-      "noReply90": 19,
-      "undatedReviews": 0,
-      "futureDatedReviews": 0,
-      "periodBasis": "publication-only-v1",
-      "lastReviewDay": "2026-11-19",
-      "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 10,
-      "trend7": {
-        "available": true,
-        "days": 7,
-        "fromDay": "2026-11-22",
-        "fromRating": 5,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
-      },
-      "trend30": {
-        "available": true,
-        "days": 30,
-        "fromDay": "2026-10-29",
-        "fromRating": 5,
-        "ratingDelta": 0,
-        "reviewDelta": 7,
-        "approximate": false
-      },
-      "trend90": {
-        "available": false,
-        "days": 90,
-        "since": "2026-10-15"
-      },
-      "ratingHistorySince": "2026-10-15",
-      "attention": true,
-      "attentionScore": 2,
-      "attentionLevel": "normal",
-      "attentionLabel": "Норма",
-      "recommendations": [
-        "Закрыть свежие отзывы без ответа."
-      ],
-      "coordinates": [
-        37.589059,
-        55.929223
-      ],
-      "region": "moscow",
-      "band": "green",
-      "signal": "5 без ответа за 30 дней",
-      "action": "Ответить на свежие отзывы"
-    },
-    {
-      "id": "133898157728",
-      "name": "Внуково",
-      "active": true,
-      "rating": 4.3,
-      "reviewCount": 11,
-      "new7": 1,
-      "new30": 2,
-      "new90": 3,
-      "below5_7": 0,
-      "below5_30": 0,
-      "below5_90": 0,
-      "low7": 0,
-      "low30": 0,
-      "low90": 0,
-      "lowNo": 1,
-      "noReply7": 1,
-      "noReply30": 2,
-      "noReply90": 3,
-      "undatedReviews": 0,
-      "futureDatedReviews": 0,
-      "periodBasis": "publication-only-v1",
-      "lastReviewDay": "2026-11-23",
-      "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 6,
-      "trend7": {
-        "available": true,
-        "days": 7,
-        "fromDay": "2026-11-22",
-        "fromRating": 4.3,
-        "ratingDelta": 0,
-        "reviewDelta": 1,
-        "approximate": false
-      },
-      "trend30": {
-        "available": true,
-        "days": 30,
-        "fromDay": "2026-10-29",
-        "fromRating": 4.3,
-        "ratingDelta": 0,
-        "reviewDelta": 2,
         "approximate": false
       },
       "trend90": {
@@ -321,7 +192,141 @@
       "attentionLabel": "Высокий",
       "recommendations": [
         "Разобрать причины рейтинга ниже цели 4.8★.",
-        "Закрыть свежие отзывы без ответа."
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
+      ],
+      "coordinates": [
+        37.570525,
+        55.919487
+      ],
+      "region": "moscow",
+      "band": "yellow",
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
+    },
+    {
+      "id": "234135876724",
+      "name": "Вёшки 2",
+      "active": true,
+      "rating": 5,
+      "reviewCount": 50,
+      "new7": 0,
+      "new30": 5,
+      "new90": 17,
+      "below5_7": 0,
+      "below5_30": 0,
+      "below5_90": 0,
+      "low7": 0,
+      "low30": 0,
+      "low90": 0,
+      "lowNo": 1,
+      "noReply7": 0,
+      "noReply30": 5,
+      "noReply90": 17,
+      "undatedReviews": 0,
+      "futureDatedReviews": 0,
+      "periodBasis": "publication-only-v1",
+      "lastReviewDay": "2026-11-19",
+      "lastReviewDateSource": "published",
+      "lastReviewAgeDays": 11,
+      "trend7": {
+        "available": true,
+        "days": 7,
+        "fromDay": "2026-11-22",
+        "fromRating": 5,
+        "ratingDelta": 0,
+        "reviewDelta": 0,
+        "approximate": false
+      },
+      "trend30": {
+        "available": true,
+        "days": 30,
+        "fromDay": "2026-10-30",
+        "fromRating": 5,
+        "ratingDelta": 0,
+        "reviewDelta": 5,
+        "approximate": false
+      },
+      "trend90": {
+        "available": false,
+        "days": 90,
+        "since": "2026-10-15"
+      },
+      "ratingHistorySince": "2026-10-15",
+      "attention": true,
+      "attentionScore": 4,
+      "attentionLevel": "watch",
+      "attentionLabel": "Наблюдать",
+      "recommendations": [
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
+      ],
+      "coordinates": [
+        37.589059,
+        55.929223
+      ],
+      "region": "moscow",
+      "band": "green",
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
+    },
+    {
+      "id": "133898157728",
+      "name": "Внуково",
+      "active": true,
+      "rating": 4.3,
+      "reviewCount": 11,
+      "new7": 0,
+      "new30": 2,
+      "new90": 3,
+      "below5_7": 0,
+      "below5_30": 0,
+      "below5_90": 0,
+      "low7": 0,
+      "low30": 0,
+      "low90": 0,
+      "lowNo": 1,
+      "noReply7": 0,
+      "noReply30": 2,
+      "noReply90": 3,
+      "undatedReviews": 0,
+      "futureDatedReviews": 0,
+      "periodBasis": "publication-only-v1",
+      "lastReviewDay": "2026-11-23",
+      "lastReviewDateSource": "published",
+      "lastReviewAgeDays": 7,
+      "trend7": {
+        "available": true,
+        "days": 7,
+        "fromDay": "2026-11-22",
+        "fromRating": 4.3,
+        "ratingDelta": 0,
+        "reviewDelta": 1,
+        "approximate": false
+      },
+      "trend30": {
+        "available": true,
+        "days": 30,
+        "fromDay": "2026-10-30",
+        "fromRating": 4.3,
+        "ratingDelta": 0,
+        "reviewDelta": 2,
+        "approximate": false
+      },
+      "trend90": {
+        "available": false,
+        "days": 90,
+        "since": "2026-10-15"
+      },
+      "ratingHistorySince": "2026-10-15",
+      "attention": true,
+      "attentionScore": 8,
+      "attentionLevel": "critical",
+      "attentionLabel": "Критический",
+      "recommendations": [
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.254371,
@@ -329,8 +334,8 @@
       ],
       "region": "moscow",
       "band": "red",
-      "signal": "Рейтинг 4.3 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "25448067823",
@@ -356,7 +361,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-08-26",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 95,
+      "lastReviewAgeDays": 96,
       "trend7": {
         "available": true,
         "days": 7,
@@ -369,10 +374,76 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.3,
         "ratingDelta": 0,
         "reviewDelta": 0,
+        "approximate": false
+      },
+      "trend90": {
+        "available": false,
+        "days": 90,
+        "since": "2026-10-15"
+      },
+      "ratingHistorySince": "2026-10-15",
+      "attention": true,
+      "attentionScore": 6,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
+      "recommendations": [
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
+      ],
+      "coordinates": [
+        37.571174,
+        55.71983
+      ],
+      "region": "moscow",
+      "band": "red",
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
+    },
+    {
+      "id": "28524928026",
+      "name": "Люберцы",
+      "active": true,
+      "rating": 5,
+      "reviewCount": 69,
+      "new7": 0,
+      "new30": 6,
+      "new90": 19,
+      "below5_7": 0,
+      "below5_30": 0,
+      "below5_90": 0,
+      "low7": 0,
+      "low30": 0,
+      "low90": 0,
+      "lowNo": 1,
+      "noReply7": 0,
+      "noReply30": 6,
+      "noReply90": 19,
+      "undatedReviews": 0,
+      "futureDatedReviews": 0,
+      "periodBasis": "publication-only-v1",
+      "lastReviewDay": "2026-11-23",
+      "lastReviewDateSource": "published",
+      "lastReviewAgeDays": 7,
+      "trend7": {
+        "available": true,
+        "days": 7,
+        "fromDay": "2026-11-22",
+        "fromRating": 5,
+        "ratingDelta": 0,
+        "reviewDelta": 2,
+        "approximate": false
+      },
+      "trend30": {
+        "available": true,
+        "days": 30,
+        "fromDay": "2026-10-30",
+        "fromRating": 5,
+        "ratingDelta": 0,
+        "reviewDelta": 6,
         "approximate": false
       },
       "trend90": {
@@ -386,72 +457,8 @@
       "attentionLevel": "watch",
       "attentionLabel": "Наблюдать",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
-      ],
-      "coordinates": [
-        37.571174,
-        55.71983
-      ],
-      "region": "moscow",
-      "band": "red",
-      "signal": "Рейтинг 4.3 ниже 4.8",
-      "action": "Посмотреть отзывы"
-    },
-    {
-      "id": "28524928026",
-      "name": "Люберцы",
-      "active": true,
-      "rating": 5,
-      "reviewCount": 69,
-      "new7": 2,
-      "new30": 6,
-      "new90": 19,
-      "below5_7": 0,
-      "below5_30": 0,
-      "below5_90": 0,
-      "low7": 0,
-      "low30": 0,
-      "low90": 0,
-      "lowNo": 1,
-      "noReply7": 2,
-      "noReply30": 6,
-      "noReply90": 19,
-      "undatedReviews": 0,
-      "futureDatedReviews": 0,
-      "periodBasis": "publication-only-v1",
-      "lastReviewDay": "2026-11-23",
-      "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 6,
-      "trend7": {
-        "available": true,
-        "days": 7,
-        "fromDay": "2026-11-22",
-        "fromRating": 5,
-        "ratingDelta": 0,
-        "reviewDelta": 2,
-        "approximate": false
-      },
-      "trend30": {
-        "available": true,
-        "days": 30,
-        "fromDay": "2026-10-29",
-        "fromRating": 5,
-        "ratingDelta": 0,
-        "reviewDelta": 7,
-        "approximate": false
-      },
-      "trend90": {
-        "available": false,
-        "days": 90,
-        "since": "2026-10-15"
-      },
-      "ratingHistorySince": "2026-10-15",
-      "attention": true,
-      "attentionScore": 2,
-      "attentionLevel": "normal",
-      "attentionLabel": "Норма",
-      "recommendations": [
-        "Закрыть свежие отзывы без ответа."
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.91443,
@@ -459,8 +466,8 @@
       ],
       "region": "moscow",
       "band": "green",
-      "signal": "6 без ответа за 30 дней",
-      "action": "Ответить на свежие отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "148591524142",
@@ -470,7 +477,7 @@
       "reviewCount": 8,
       "new7": 1,
       "new30": 4,
-      "new90": 5,
+      "new90": 4,
       "below5_7": 0,
       "below5_30": 0,
       "below5_90": 0,
@@ -480,13 +487,13 @@
       "lowNo": 0,
       "noReply7": 1,
       "noReply30": 4,
-      "noReply90": 5,
+      "noReply90": 4,
       "undatedReviews": 1,
       "futureDatedReviews": 0,
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-11-24",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 5,
+      "lastReviewAgeDays": 6,
       "trend7": {
         "available": true,
         "days": 7,
@@ -499,7 +506,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.2,
         "ratingDelta": 0.2,
         "reviewDelta": 4,
@@ -512,12 +519,13 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 5,
+      "attentionScore": 7,
       "attentionLevel": "high",
       "attentionLabel": "Высокий",
       "recommendations": [
         "Разобрать причины рейтинга ниже цели 4.8★.",
-        "Закрыть свежие отзывы без ответа."
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         30.288874,
@@ -525,8 +533,8 @@
       ],
       "region": "spb",
       "band": "orange",
-      "signal": "Рейтинг 4.4 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "189001895569",
@@ -552,7 +560,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-11-25",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 4,
+      "lastReviewAgeDays": 5,
       "trend7": {
         "available": true,
         "days": 7,
@@ -565,10 +573,10 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.6,
         "ratingDelta": 0.2,
-        "reviewDelta": 5,
+        "reviewDelta": 3,
         "approximate": false
       },
       "trend90": {
@@ -578,11 +586,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 2,
-      "attentionLevel": "normal",
-      "attentionLabel": "Норма",
+      "attentionScore": 4,
+      "attentionLevel": "watch",
+      "attentionLabel": "Наблюдать",
       "recommendations": [
-        "Закрыть свежие отзывы без ответа."
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         30.364233,
@@ -590,8 +599,8 @@
       ],
       "region": "spb",
       "band": "green",
-      "signal": "3 без ответа за 30 дней",
-      "action": "Ответить на свежие отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "202990118089",
@@ -617,7 +626,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-11-07",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 22,
+      "lastReviewAgeDays": 23,
       "trend7": {
         "available": true,
         "days": 7,
@@ -630,7 +639,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 5,
         "ratingDelta": 0,
         "reviewDelta": 1,
@@ -643,11 +652,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 1,
-      "attentionLevel": "normal",
-      "attentionLabel": "Норма",
+      "attentionScore": 3,
+      "attentionLevel": "watch",
+      "attentionLabel": "Наблюдать",
       "recommendations": [
-        "Закрыть свежие отзывы без ответа."
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.231108,
@@ -655,8 +665,8 @@
       ],
       "region": "moscow",
       "band": "green",
-      "signal": "1 без ответа за 30 дней",
-      "action": "Ответить на свежие отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "41562165303",
@@ -682,7 +692,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-11-06",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 23,
+      "lastReviewAgeDays": 24,
       "trend7": {
         "available": true,
         "days": 7,
@@ -695,7 +705,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.8,
         "ratingDelta": 0,
         "reviewDelta": 2,
@@ -708,11 +718,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 2,
-      "attentionLevel": "normal",
-      "attentionLabel": "Норма",
+      "attentionScore": 4,
+      "attentionLevel": "watch",
+      "attentionLabel": "Наблюдать",
       "recommendations": [
-        "Закрыть свежие отзывы без ответа."
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         30.499169,
@@ -720,8 +731,8 @@
       ],
       "region": "spb",
       "band": "green",
-      "signal": "2 без ответа за 30 дней",
-      "action": "Ответить на свежие отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "97691792751",
@@ -747,7 +758,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-10-09",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 51,
+      "lastReviewAgeDays": 52,
       "trend7": {
         "available": false,
         "days": 7,
@@ -804,7 +815,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-11-09",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 20,
+      "lastReviewAgeDays": 21,
       "trend7": {
         "available": true,
         "days": 7,
@@ -817,7 +828,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.5,
         "ratingDelta": 0,
         "reviewDelta": 1,
@@ -830,12 +841,13 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 4,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 6,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
         "Разобрать причины рейтинга ниже цели 4.8★.",
-        "Закрыть свежие отзывы без ответа."
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         30.311008,
@@ -843,8 +855,8 @@
       ],
       "region": "spb",
       "band": "orange",
-      "signal": "Рейтинг 4.5 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "41502583292",
@@ -870,7 +882,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-11-12",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 17,
+      "lastReviewAgeDays": 18,
       "trend7": {
         "available": true,
         "days": 7,
@@ -883,7 +895,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.5,
         "ratingDelta": 0.1,
         "reviewDelta": 2,
@@ -896,12 +908,13 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 5,
+      "attentionScore": 7,
       "attentionLevel": "high",
       "attentionLabel": "Высокий",
       "recommendations": [
         "Разобрать причины рейтинга ниже цели 4.8★.",
-        "Закрыть свежие отзывы без ответа."
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.680209,
@@ -909,8 +922,8 @@
       ],
       "region": "moscow",
       "band": "yellow",
-      "signal": "Рейтинг 4.6 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "89154501833",
@@ -936,7 +949,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-11-10",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 19,
+      "lastReviewAgeDays": 20,
       "trend7": {
         "available": true,
         "days": 7,
@@ -949,10 +962,10 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.9,
         "ratingDelta": 0,
-        "reviewDelta": 7,
+        "reviewDelta": 6,
         "approximate": false
       },
       "trend90": {
@@ -962,11 +975,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 2,
-      "attentionLevel": "normal",
-      "attentionLabel": "Норма",
+      "attentionScore": 4,
+      "attentionLevel": "watch",
+      "attentionLabel": "Наблюдать",
       "recommendations": [
-        "Закрыть свежие отзывы без ответа."
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         30.449888,
@@ -974,8 +988,8 @@
       ],
       "region": "spb",
       "band": "green",
-      "signal": "4 без ответа за 30 дней",
-      "action": "Ответить на свежие отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "48001119656",
@@ -1001,7 +1015,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-09-11",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 79,
+      "lastReviewAgeDays": 80,
       "trend7": {
         "available": true,
         "days": 7,
@@ -1014,7 +1028,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.6,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1027,11 +1041,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 3,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 5,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.758823,
@@ -1039,8 +1054,8 @@
       ],
       "region": "moscow",
       "band": "yellow",
-      "signal": "Рейтинг 4.6 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "206360892688",
@@ -1066,7 +1081,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-11-24",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 5,
+      "lastReviewAgeDays": 6,
       "trend7": {
         "available": true,
         "days": 7,
@@ -1079,7 +1094,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.3,
         "ratingDelta": 0.3,
         "reviewDelta": 6,
@@ -1092,12 +1107,13 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 5,
+      "attentionScore": 7,
       "attentionLevel": "high",
       "attentionLabel": "Высокий",
       "recommendations": [
         "Разобрать причины рейтинга ниже цели 4.8★.",
-        "Закрыть свежие отзывы без ответа."
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         30.365626,
@@ -1105,8 +1121,8 @@
       ],
       "region": "spb",
       "band": "yellow",
-      "signal": "Рейтинг 4.6 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "138863571990",
@@ -1116,7 +1132,7 @@
       "reviewCount": 97,
       "new7": 1,
       "new30": 10,
-      "new90": 21,
+      "new90": 20,
       "below5_7": 0,
       "below5_30": 0,
       "below5_90": 0,
@@ -1126,13 +1142,13 @@
       "lowNo": 7,
       "noReply7": 1,
       "noReply30": 10,
-      "noReply90": 21,
+      "noReply90": 20,
       "undatedReviews": 2,
       "futureDatedReviews": 0,
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-11-26",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 3,
+      "lastReviewAgeDays": 4,
       "trend7": {
         "available": true,
         "days": 7,
@@ -1145,10 +1161,10 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 5,
         "ratingDelta": 0,
-        "reviewDelta": 11,
+        "reviewDelta": 10,
         "approximate": false
       },
       "trend90": {
@@ -1158,11 +1174,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 2,
-      "attentionLevel": "normal",
-      "attentionLabel": "Норма",
+      "attentionScore": 4,
+      "attentionLevel": "watch",
+      "attentionLabel": "Наблюдать",
       "recommendations": [
-        "Закрыть свежие отзывы без ответа."
+        "Закрыть свежие отзывы без ответа.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.430031,
@@ -1170,8 +1187,8 @@
       ],
       "region": "moscow",
       "band": "green",
-      "signal": "10 без ответа за 30 дней",
-      "action": "Ответить на свежие отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "159095481106",
@@ -1197,7 +1214,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-10-09",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 51,
+      "lastReviewAgeDays": 52,
       "trend7": {
         "available": true,
         "days": 7,
@@ -1210,7 +1227,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.8,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1222,19 +1239,21 @@
         "since": "2026-10-15"
       },
       "ratingHistorySince": "2026-10-15",
-      "attention": false,
-      "attentionScore": 0,
+      "attention": true,
+      "attentionScore": 2,
       "attentionLevel": "normal",
       "attentionLabel": "Норма",
       "recommendations": [
-        "Срочных действий нет."
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.785746,
         55.817704
       ],
       "region": "moscow",
-      "band": "green"
+      "band": "green",
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "124046528827",
@@ -1260,7 +1279,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2024-03-28",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 976,
+      "lastReviewAgeDays": 977,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1269,7 +1288,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.5,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1282,11 +1301,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 3,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 5,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.579978,
@@ -1294,8 +1314,8 @@
       ],
       "region": "moscow",
       "band": "orange",
-      "signal": "Рейтинг 4.5 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "1292274959",
@@ -1321,7 +1341,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2024-11-16",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 743,
+      "lastReviewAgeDays": 744,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1330,7 +1350,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.7,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1343,11 +1363,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 2,
-      "attentionLevel": "normal",
-      "attentionLabel": "Норма",
+      "attentionScore": 4,
+      "attentionLevel": "watch",
+      "attentionLabel": "Наблюдать",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.609654,
@@ -1355,8 +1376,8 @@
       ],
       "region": "moscow",
       "band": "yellow",
-      "signal": "Рейтинг 4.7 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "97016834505",
@@ -1382,7 +1403,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2020-02-17",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 2477,
+      "lastReviewAgeDays": 2478,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1391,7 +1412,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.2,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1404,11 +1425,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 4,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 6,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.501851,
@@ -1416,8 +1438,8 @@
       ],
       "region": "moscow",
       "band": "red",
-      "signal": "Рейтинг 4.2 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "70286938525",
@@ -1443,7 +1465,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2023-12-09",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1086,
+      "lastReviewAgeDays": 1087,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1452,7 +1474,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.5,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1465,11 +1487,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 3,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 5,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.528437,
@@ -1477,8 +1500,8 @@
       ],
       "region": "moscow",
       "band": "orange",
-      "signal": "Рейтинг 4.5 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "51098051930",
@@ -1504,7 +1527,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2025-05-03",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 575,
+      "lastReviewAgeDays": 576,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1513,7 +1536,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1526,11 +1549,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 4,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 6,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.798816,
@@ -1538,8 +1562,8 @@
       ],
       "region": "moscow",
       "band": "red",
-      "signal": "Рейтинг 4.0 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "138250466418",
@@ -1565,7 +1589,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2023-12-23",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1072,
+      "lastReviewAgeDays": 1073,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1574,7 +1598,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.7,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1587,11 +1611,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 2,
-      "attentionLevel": "normal",
-      "attentionLabel": "Норма",
+      "attentionScore": 4,
+      "attentionLevel": "watch",
+      "attentionLabel": "Наблюдать",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.54047,
@@ -1599,8 +1624,8 @@
       ],
       "region": "moscow",
       "band": "yellow",
-      "signal": "Рейтинг 4.7 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "202839031465",
@@ -1626,7 +1651,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2025-04-18",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 590,
+      "lastReviewAgeDays": 591,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1635,7 +1660,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.7,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1648,11 +1673,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 2,
-      "attentionLevel": "normal",
-      "attentionLabel": "Норма",
+      "attentionScore": 4,
+      "attentionLevel": "watch",
+      "attentionLabel": "Наблюдать",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.450093,
@@ -1660,8 +1686,8 @@
       ],
       "region": "moscow",
       "band": "yellow",
-      "signal": "Рейтинг 4.7 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "101233466519",
@@ -1687,7 +1713,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2023-12-22",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1073,
+      "lastReviewAgeDays": 1074,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1696,7 +1722,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.8,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1708,19 +1734,21 @@
         "since": "2026-10-15"
       },
       "ratingHistorySince": "2026-10-15",
-      "attention": false,
-      "attentionScore": 0,
+      "attention": true,
+      "attentionScore": 2,
       "attentionLevel": "normal",
       "attentionLabel": "Норма",
       "recommendations": [
-        "Срочных действий нет."
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.527094,
         55.65949
       ],
       "region": "moscow",
-      "band": "green"
+      "band": "green",
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "229242049255",
@@ -1746,7 +1774,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2023-09-13",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1173,
+      "lastReviewAgeDays": 1174,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1755,7 +1783,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.8,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1767,19 +1795,21 @@
         "since": "2026-10-15"
       },
       "ratingHistorySince": "2026-10-15",
-      "attention": false,
-      "attentionScore": 0,
+      "attention": true,
+      "attentionScore": 2,
       "attentionLevel": "normal",
       "attentionLabel": "Норма",
       "recommendations": [
-        "Срочных действий нет."
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.463386,
         55.862237
       ],
       "region": "spb",
-      "band": "green"
+      "band": "green",
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "16902258832",
@@ -1805,7 +1835,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-01-27",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 306,
+      "lastReviewAgeDays": 307,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1814,7 +1844,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.4,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1827,11 +1857,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 3,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 5,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.393919,
@@ -1839,8 +1870,8 @@
       ],
       "region": "moscow",
       "band": "orange",
-      "signal": "Рейтинг 4.4 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "87874661964",
@@ -1866,7 +1897,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2023-10-13",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1143,
+      "lastReviewAgeDays": 1144,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1888,11 +1919,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 4,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 6,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.725206,
@@ -1900,8 +1932,8 @@
       ],
       "region": "moscow",
       "band": "red",
-      "signal": "Рейтинг 4.3 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "47258285319",
@@ -1927,7 +1959,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-01-19",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 314,
+      "lastReviewAgeDays": 315,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1936,7 +1968,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.9,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1948,19 +1980,21 @@
         "since": "2026-10-15"
       },
       "ratingHistorySince": "2026-10-15",
-      "attention": false,
-      "attentionScore": 0,
+      "attention": true,
+      "attentionScore": 2,
       "attentionLevel": "normal",
       "attentionLabel": "Норма",
       "recommendations": [
-        "Срочных действий нет."
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.708163,
         55.891984
       ],
       "region": "moscow",
-      "band": "green"
+      "band": "green",
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "38728845294",
@@ -1986,7 +2020,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-07-17",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 135,
+      "lastReviewAgeDays": 136,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1995,7 +2029,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.9,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -2007,19 +2041,21 @@
         "since": "2026-10-15"
       },
       "ratingHistorySince": "2026-10-15",
-      "attention": false,
-      "attentionScore": 0,
+      "attention": true,
+      "attentionScore": 2,
       "attentionLevel": "normal",
       "attentionLabel": "Норма",
       "recommendations": [
-        "Срочных действий нет."
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.758356,
         55.881737
       ],
       "region": "moscow",
-      "band": "green"
+      "band": "green",
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "28991532988",
@@ -2045,7 +2081,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-08-13",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 108,
+      "lastReviewAgeDays": 109,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2067,11 +2103,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 4,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 6,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.780635,
@@ -2079,8 +2116,8 @@
       ],
       "region": "moscow",
       "band": "red",
-      "signal": "Рейтинг 4.3 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "31152751979",
@@ -2106,7 +2143,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2020-09-02",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 2279,
+      "lastReviewAgeDays": 2280,
       "trend7": {
         "available": true,
         "days": 7,
@@ -2117,9 +2154,13 @@
         "approximate": false
       },
       "trend30": {
-        "available": false,
+        "available": true,
         "days": 30,
-        "since": "2026-10-30"
+        "fromDay": "2026-10-30",
+        "fromRating": 4.3,
+        "ratingDelta": 0,
+        "reviewDelta": 0,
+        "approximate": false
       },
       "trend90": {
         "available": false,
@@ -2128,11 +2169,12 @@
       },
       "ratingHistorySince": "2026-10-30",
       "attention": true,
-      "attentionScore": 4,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 6,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.642294,
@@ -2140,8 +2182,8 @@
       ],
       "region": "moscow",
       "band": "red",
-      "signal": "Рейтинг 4.3 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "198171681540",
@@ -2167,7 +2209,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2025-05-22",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 556,
+      "lastReviewAgeDays": 557,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2176,7 +2218,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -2189,11 +2231,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 4,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 6,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.177371,
@@ -2201,8 +2244,8 @@
       ],
       "region": "moscow",
       "band": "red",
-      "signal": "Рейтинг 4.0 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "70233846022",
@@ -2228,7 +2271,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2025-06-04",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 543,
+      "lastReviewAgeDays": 544,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2250,11 +2293,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 3,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 5,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.158605,
@@ -2262,8 +2306,8 @@
       ],
       "region": "moscow",
       "band": "orange",
-      "signal": "Рейтинг 4.5 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "21458623633",
@@ -2289,7 +2333,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2023-09-07",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1179,
+      "lastReviewAgeDays": 1180,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2298,7 +2342,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.3,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -2311,11 +2355,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 4,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 6,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.79605,
@@ -2323,8 +2368,8 @@
       ],
       "region": "moscow",
       "band": "red",
-      "signal": "Рейтинг 4.3 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "243547050778",
@@ -2350,7 +2395,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2022-07-07",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1606,
+      "lastReviewAgeDays": 1607,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2359,7 +2404,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.6,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -2372,11 +2417,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 3,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 5,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.722514,
@@ -2384,8 +2430,8 @@
       ],
       "region": "moscow",
       "band": "yellow",
-      "signal": "Рейтинг 4.6 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "120529177523",
@@ -2411,7 +2457,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2024-08-20",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 831,
+      "lastReviewAgeDays": 832,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2433,11 +2479,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 4,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 6,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.511553,
@@ -2445,8 +2492,8 @@
       ],
       "region": "moscow",
       "band": "red",
-      "signal": "Рейтинг 4.3 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "188179066370",
@@ -2472,7 +2519,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2022-06-28",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1615,
+      "lastReviewAgeDays": 1616,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2481,7 +2528,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.1,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -2494,11 +2541,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 4,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 6,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.421129,
@@ -2506,8 +2554,8 @@
       ],
       "region": "moscow",
       "band": "red",
-      "signal": "Рейтинг 4.1 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "112079808635",
@@ -2533,7 +2581,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2023-11-23",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1102,
+      "lastReviewAgeDays": 1103,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2542,7 +2590,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.2,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -2555,11 +2603,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 4,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 6,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.590239,
@@ -2567,8 +2616,8 @@
       ],
       "region": "moscow",
       "band": "red",
-      "signal": "Рейтинг 4.2 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "103997923136",
@@ -2594,7 +2643,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2020-04-14",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 2420,
+      "lastReviewAgeDays": 2421,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2616,11 +2665,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 4,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 6,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.467498,
@@ -2628,8 +2678,8 @@
       ],
       "region": "moscow",
       "band": "red",
-      "signal": "Рейтинг 4.0 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "106696494817",
@@ -2655,7 +2705,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2023-04-25",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1314,
+      "lastReviewAgeDays": 1315,
       "trend7": {
         "available": true,
         "days": 7,
@@ -2666,9 +2716,13 @@
         "approximate": false
       },
       "trend30": {
-        "available": false,
+        "available": true,
         "days": 30,
-        "since": "2026-10-30"
+        "fromDay": "2026-10-30",
+        "fromRating": 4.6,
+        "ratingDelta": 0,
+        "reviewDelta": 0,
+        "approximate": false
       },
       "trend90": {
         "available": false,
@@ -2677,11 +2731,12 @@
       },
       "ratingHistorySince": "2026-10-30",
       "attention": true,
-      "attentionScore": 3,
-      "attentionLevel": "watch",
-      "attentionLabel": "Наблюдать",
+      "attentionScore": 5,
+      "attentionLevel": "high",
+      "attentionLabel": "Высокий",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.632646,
@@ -2689,8 +2744,8 @@
       ],
       "region": "moscow",
       "band": "yellow",
-      "signal": "Рейтинг 4.6 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     },
     {
       "id": "1197847103",
@@ -2716,7 +2771,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2023-01-23",
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1406,
+      "lastReviewAgeDays": 1407,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2725,7 +2780,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-10-29",
+        "fromDay": "2026-10-30",
         "fromRating": 4.7,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -2738,11 +2793,12 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 2,
-      "attentionLevel": "normal",
-      "attentionLabel": "Норма",
+      "attentionScore": 4,
+      "attentionLevel": "watch",
+      "attentionLabel": "Наблюдать",
       "recommendations": [
-        "Разобрать причины рейтинга ниже цели 4.8★."
+        "Разобрать причины рейтинга ниже цели 4.8★.",
+        "Обновить данные территории."
       ],
       "coordinates": [
         37.707036,
@@ -2750,8 +2806,8 @@
       ],
       "region": "moscow",
       "band": "yellow",
-      "signal": "Рейтинг 4.7 ниже 4.8",
-      "action": "Посмотреть отзывы"
+      "signal": "Данные устарели",
+      "action": "Обновить данные"
     }
   ],
   "summary": {
@@ -2760,7 +2816,7 @@
     "mapped": 44,
     "missing": 1,
     "below": 30,
-    "attention": 39
+    "attention": 45
   },
   "enabled": true,
   "version": "3.55",
