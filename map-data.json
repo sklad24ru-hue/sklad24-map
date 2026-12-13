@@ -1,6 +1,6 @@
 {
   "schema": "review-map-6",
-  "generatedAt": "2026-12-12T20:11:15.358Z",
+  "generatedAt": "2026-12-13T08:41:06.804Z",
   "analyticsReady": true,
   "target": 4.8,
   "points": [
@@ -30,11 +30,11 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 26,
+      "lastReviewAgeDays": 27,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.7,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -82,7 +82,7 @@
       "reviewCount": 100,
       "new7": 0,
       "new30": 7,
-      "new90": 15,
+      "new90": 14,
       "below5_7": 0,
       "below5_30": 0,
       "below5_90": 0,
@@ -92,7 +92,7 @@
       "lowNo": 3,
       "noReply7": 0,
       "noReply30": 7,
-      "noReply90": 15,
+      "noReply90": 14,
       "undatedReviews": 0,
       "futureDatedReviews": 0,
       "periodBasis": "publication-only-v1",
@@ -100,11 +100,11 @@
       "freshnessStatus": "recent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 9,
+      "lastReviewAgeDays": 10,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 5,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -167,13 +167,13 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-12-03",
       "freshnessStatus": "recent",
-      "freshnessVerified": true,
+      "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 9,
+      "lastReviewAgeDays": 10,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.7,
         "ratingDelta": 0.1,
         "reviewDelta": 0,
@@ -220,7 +220,7 @@
       "reviewCount": 54,
       "new7": 3,
       "new30": 7,
-      "new90": 18,
+      "new90": 17,
       "below5_7": 0,
       "below5_30": 0,
       "below5_90": 0,
@@ -230,7 +230,7 @@
       "lowNo": 1,
       "noReply7": 3,
       "noReply30": 7,
-      "noReply90": 18,
+      "noReply90": 17,
       "undatedReviews": 0,
       "futureDatedReviews": 0,
       "periodBasis": "publication-only-v1",
@@ -238,11 +238,11 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1,
+      "lastReviewAgeDays": 2,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 5,
         "ratingDelta": 0,
         "reviewDelta": 3,
@@ -307,11 +307,11 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 19,
+      "lastReviewAgeDays": 20,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.3,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -377,11 +377,11 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 13,
+      "lastReviewAgeDays": 14,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.4,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -447,11 +447,11 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 5,
+      "lastReviewAgeDays": 6,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 5,
         "ratingDelta": 0,
         "reviewDelta": 1,
@@ -516,11 +516,11 @@
       "freshnessStatus": "recent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 18,
+      "lastReviewAgeDays": 19,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.4,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -586,11 +586,11 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 17,
+      "lastReviewAgeDays": 18,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.8,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -655,11 +655,11 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 13,
+      "lastReviewAgeDays": 14,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 5,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -724,11 +724,11 @@
       "freshnessStatus": "silent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 36,
+      "lastReviewAgeDays": 37,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.8,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -791,11 +791,11 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 4,
+      "lastReviewAgeDays": 5,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.1,
         "ratingDelta": 0,
         "reviewDelta": 1,
@@ -864,7 +864,7 @@
         "available": false,
         "days": 7,
         "since": "2026-12-04",
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "reviewDelta": 0
       },
       "trend30": {
@@ -922,11 +922,11 @@
       "freshnessStatus": "silent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 33,
+      "lastReviewAgeDays": 34,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.5,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -991,11 +991,11 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 5,
+      "lastReviewAgeDays": 6,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.6,
         "ratingDelta": 0.1,
         "reviewDelta": 1,
@@ -1061,11 +1061,11 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 11,
+      "lastReviewAgeDays": 12,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.9,
         "ratingDelta": 0.1,
         "reviewDelta": 0,
@@ -1130,11 +1130,11 @@
       "freshnessStatus": "silent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 92,
+      "lastReviewAgeDays": 93,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.6,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1199,11 +1199,11 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 18,
+      "lastReviewAgeDays": 19,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.6,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1269,11 +1269,11 @@
       "freshnessStatus": "recent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 11,
+      "lastReviewAgeDays": 12,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 5,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1338,11 +1338,11 @@
       "freshnessStatus": "silent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 64,
+      "lastReviewAgeDays": 65,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.8,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1405,15 +1405,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 989,
+      "lastReviewAgeDays": 990,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.5,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -1473,15 +1471,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 756,
+      "lastReviewAgeDays": 757,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.7,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -1541,15 +1537,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 2490,
+      "lastReviewAgeDays": 2491,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.2,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -1609,15 +1603,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1099,
+      "lastReviewAgeDays": 1100,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.5,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -1677,15 +1669,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 588,
+      "lastReviewAgeDays": 589,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -1745,15 +1735,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1085,
+      "lastReviewAgeDays": 1086,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.7,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -1813,15 +1801,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 603,
+      "lastReviewAgeDays": 604,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.7,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -1881,15 +1867,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1086,
+      "lastReviewAgeDays": 1087,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.8,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -1948,15 +1932,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1186,
+      "lastReviewAgeDays": 1187,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.8,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -2015,15 +1997,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 319,
+      "lastReviewAgeDays": 320,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.4,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -2083,15 +2063,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1156,
+      "lastReviewAgeDays": 1157,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.3,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -2151,15 +2129,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 327,
+      "lastReviewAgeDays": 328,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.9,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -2218,15 +2194,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 148,
+      "lastReviewAgeDays": 149,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.9,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -2285,15 +2259,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 121,
+      "lastReviewAgeDays": 122,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.3,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -2353,11 +2325,11 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 2292,
+      "lastReviewAgeDays": 2293,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.3,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -2422,15 +2394,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 569,
+      "lastReviewAgeDays": 570,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -2490,15 +2460,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 556,
+      "lastReviewAgeDays": 557,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.5,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -2558,15 +2526,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1192,
+      "lastReviewAgeDays": 1193,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.3,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -2626,15 +2592,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1619,
+      "lastReviewAgeDays": 1620,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.6,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -2694,15 +2658,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 844,
+      "lastReviewAgeDays": 845,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.3,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -2762,15 +2724,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1628,
+      "lastReviewAgeDays": 1629,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.1,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -2830,15 +2790,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1115,
+      "lastReviewAgeDays": 1116,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.2,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -2898,15 +2856,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 2433,
+      "lastReviewAgeDays": 2434,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
@@ -2966,11 +2922,11 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1327,
+      "lastReviewAgeDays": 1328,
       "trend7": {
         "available": true,
         "days": 7,
-        "fromDay": "2026-12-05",
+        "fromDay": "2026-12-06",
         "fromRating": 4.6,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -3035,15 +2991,13 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1419,
+      "lastReviewAgeDays": 1420,
       "trend7": {
-        "available": true,
+        "available": false,
         "days": 7,
-        "fromDay": "2026-12-04",
-        "fromRating": 4.7,
-        "ratingDelta": 0,
-        "reviewDelta": 0,
-        "approximate": false
+        "since": "2026-10-15",
+        "fromDay": "",
+        "reviewDelta": null
       },
       "trend30": {
         "available": false,
