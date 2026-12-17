@@ -1,6 +1,6 @@
 {
   "schema": "review-map-6",
-  "generatedAt": "2026-12-17T03:17:44.422Z",
+  "generatedAt": "2026-12-17T10:24:04.682Z",
   "analyticsReady": true,
   "target": 4.8,
   "points": [
@@ -244,7 +244,7 @@
         "fromDay": "2026-12-10",
         "fromRating": 5,
         "ratingDelta": 0,
-        "reviewDelta": 4,
+        "reviewDelta": 3,
         "approximate": false
       },
       "trend30": {
