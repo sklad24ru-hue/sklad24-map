@@ -1,6 +1,6 @@
 {
   "schema": "review-map-6",
-  "generatedAt": "2026-12-19T17:19:35.078Z",
+  "generatedAt": "2026-12-19T20:27:01.996Z",
   "analyticsReady": true,
   "target": 4.8,
   "points": [
@@ -2388,7 +2388,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-18",
+        "fromDay": "2026-11-19",
         "fromRating": 4.3,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -3002,7 +3002,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-18",
+        "fromDay": "2026-11-19",
         "fromRating": 4.6,
         "ratingDelta": 0,
         "reviewDelta": 0,
