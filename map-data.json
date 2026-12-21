@@ -1,6 +1,6 @@
 {
   "schema": "review-map-6",
-  "generatedAt": "2026-12-21T07:56:05.821Z",
+  "generatedAt": "2026-12-21T17:48:19.254Z",
   "analyticsReady": true,
   "target": 4.8,
   "points": [
@@ -183,7 +183,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 4.7,
         "ratingDelta": 0.1,
         "reviewDelta": 2,
@@ -253,7 +253,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 5,
         "ratingDelta": 0,
         "reviewDelta": 6,
@@ -323,7 +323,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 4.3,
         "ratingDelta": 0,
         "reviewDelta": 1,
@@ -394,7 +394,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 4.3,
         "ratingDelta": 0.1,
         "reviewDelta": 2,
@@ -465,7 +465,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 5,
         "ratingDelta": 0,
         "reviewDelta": 3,
@@ -535,7 +535,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 4.4,
         "ratingDelta": 0,
         "reviewDelta": 1,
@@ -606,7 +606,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 4.7,
         "ratingDelta": 0.1,
         "reviewDelta": 1,
@@ -676,7 +676,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 5,
         "ratingDelta": 0,
         "reviewDelta": 1,
@@ -746,7 +746,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 4.8,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -949,7 +949,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 4.5,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1019,7 +1019,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 4.6,
         "ratingDelta": 0.1,
         "reviewDelta": 2,
@@ -1090,7 +1090,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 4.9,
         "ratingDelta": 0.1,
         "reviewDelta": 1,
@@ -1160,7 +1160,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 4.6,
         "ratingDelta": 0,
         "reviewDelta": 0,
@@ -1230,7 +1230,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 4.5,
         "ratingDelta": 0.1,
         "reviewDelta": 1,
@@ -1301,10 +1301,10 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 5,
         "ratingDelta": 0,
-        "reviewDelta": 4,
+        "reviewDelta": 3,
         "approximate": false
       },
       "trend90": {
@@ -1371,7 +1371,7 @@
       "trend30": {
         "available": true,
         "days": 30,
-        "fromDay": "2026-11-20",
+        "fromDay": "2026-11-21",
         "fromRating": 4.8,
         "ratingDelta": 0,
         "reviewDelta": 0,
