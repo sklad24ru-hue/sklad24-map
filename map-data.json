@@ -1,6 +1,6 @@
 {
   "schema": "review-map-6",
-  "generatedAt": "2026-12-24T00:54:52.357Z",
+  "generatedAt": "2026-12-24T07:13:58.406Z",
   "analyticsReady": true,
   "target": 4.8,
   "points": [
@@ -1313,7 +1313,7 @@
       "name": "Черкизовская",
       "active": true,
       "rating": 4.8,
-      "reviewCount": 26,
+      "reviewCount": 27,
       "new7": 1,
       "new30": 1,
       "new90": 3,
@@ -1332,7 +1332,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-12-23",
       "freshnessStatus": "recent",
-      "freshnessVerified": false,
+      "freshnessVerified": true,
       "lastReviewDateSource": "published",
       "lastReviewAgeDays": 1,
       "trend7": {
@@ -1341,7 +1341,7 @@
         "fromDay": "2026-12-16",
         "fromRating": 4.8,
         "ratingDelta": 0,
-        "reviewDelta": 0,
+        "reviewDelta": 1,
         "approximate": false
       },
       "trend30": {
@@ -1350,7 +1350,7 @@
         "fromDay": "2026-11-23",
         "fromRating": 4.8,
         "ratingDelta": 0,
-        "reviewDelta": 0,
+        "reviewDelta": 1,
         "approximate": false
       },
       "trend90": {
