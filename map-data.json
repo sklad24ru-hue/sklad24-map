@@ -1,6 +1,6 @@
 {
   "schema": "review-map-6",
-  "generatedAt": "2026-12-29T16:00:28.081Z",
+  "generatedAt": "2026-12-29T22:09:54.501Z",
   "analyticsReady": true,
   "target": 4.8,
   "points": [
@@ -30,7 +30,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 43,
+      "lastReviewAgeDays": 44,
       "trend7": {
         "available": false,
         "days": 7,
@@ -95,7 +95,7 @@
       "freshnessStatus": "recent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 26,
+      "lastReviewAgeDays": 27,
       "trend7": {
         "available": false,
         "days": 7,
@@ -141,7 +141,7 @@
       "rating": 4.8,
       "reviewCount": 66,
       "new7": 0,
-      "new30": 2,
+      "new30": 1,
       "new90": 17,
       "below5_7": 0,
       "below5_30": 0,
@@ -151,7 +151,7 @@
       "low90": 0,
       "lowNo": 2,
       "noReply7": 0,
-      "noReply30": 2,
+      "noReply30": 1,
       "noReply90": 17,
       "undatedReviews": 0,
       "futureDatedReviews": 0,
@@ -160,7 +160,7 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 26,
+      "lastReviewAgeDays": 27,
       "trend7": {
         "available": false,
         "days": 7,
@@ -184,7 +184,7 @@
       },
       "ratingHistorySince": "2026-10-15",
       "attention": true,
-      "attentionScore": 2,
+      "attentionScore": 1,
       "attentionLevel": "normal",
       "attentionLabel": "Норма",
       "recommendations": [
@@ -196,7 +196,7 @@
       ],
       "region": "moscow",
       "band": "green",
-      "signal": "2 без ответа за 30 дней",
+      "signal": "1 без ответа за 30 дней",
       "action": "Ответить на свежие отзывы"
     },
     {
@@ -225,7 +225,7 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 14,
+      "lastReviewAgeDays": 15,
       "trend7": {
         "available": false,
         "days": 7,
@@ -290,7 +290,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 36,
+      "lastReviewAgeDays": 37,
       "trend7": {
         "available": false,
         "days": 7,
@@ -352,10 +352,10 @@
       "futureDatedReviews": 0,
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-11-29",
-      "freshnessStatus": "recent",
+      "freshnessStatus": "silent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 30,
+      "lastReviewAgeDays": 31,
       "trend7": {
         "available": false,
         "days": 7,
@@ -420,7 +420,7 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 22,
+      "lastReviewAgeDays": 23,
       "trend7": {
         "available": false,
         "days": 7,
@@ -485,7 +485,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 35,
+      "lastReviewAgeDays": 36,
       "trend7": {
         "available": false,
         "days": 7,
@@ -550,7 +550,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 34,
+      "lastReviewAgeDays": 35,
       "trend7": {
         "available": false,
         "days": 7,
@@ -610,10 +610,10 @@
       "futureDatedReviews": 0,
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-11-29",
-      "freshnessStatus": "recent",
+      "freshnessStatus": "silent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 30,
+      "lastReviewAgeDays": 31,
       "trend7": {
         "available": false,
         "days": 7,
@@ -658,7 +658,7 @@
       "reviewCount": 16,
       "new7": 0,
       "new30": 0,
-      "new90": 3,
+      "new90": 2,
       "below5_7": 0,
       "below5_30": 0,
       "below5_90": 0,
@@ -668,7 +668,7 @@
       "lowNo": 1,
       "noReply7": 0,
       "noReply30": 0,
-      "noReply90": 3,
+      "noReply90": 2,
       "undatedReviews": 0,
       "futureDatedReviews": 0,
       "periodBasis": "publication-only-v1",
@@ -676,7 +676,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 53,
+      "lastReviewAgeDays": 54,
       "trend7": {
         "available": false,
         "days": 7,
@@ -739,7 +739,7 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 8,
+      "lastReviewAgeDays": 9,
       "trend7": {
         "available": false,
         "days": 7,
@@ -805,7 +805,7 @@
       "freshnessStatus": "recent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 4,
+      "lastReviewAgeDays": 5,
       "trend7": {
         "available": false,
         "days": 7,
@@ -852,7 +852,7 @@
       "reviewCount": 9,
       "new7": 0,
       "new30": 0,
-      "new90": 2,
+      "new90": 1,
       "below5_7": 0,
       "below5_30": 0,
       "below5_90": 0,
@@ -862,7 +862,7 @@
       "lowNo": 0,
       "noReply7": 0,
       "noReply30": 0,
-      "noReply90": 2,
+      "noReply90": 1,
       "undatedReviews": 0,
       "futureDatedReviews": 0,
       "periodBasis": "publication-only-v1",
@@ -870,7 +870,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 50,
+      "lastReviewAgeDays": 51,
       "trend7": {
         "available": false,
         "days": 7,
@@ -935,7 +935,7 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 22,
+      "lastReviewAgeDays": 23,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1001,7 +1001,7 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 28,
+      "lastReviewAgeDays": 29,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1066,7 +1066,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 109,
+      "lastReviewAgeDays": 110,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1131,7 +1131,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 35,
+      "lastReviewAgeDays": 36,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1196,7 +1196,7 @@
       "freshnessStatus": "recent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 10,
+      "lastReviewAgeDays": 11,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1241,9 +1241,9 @@
       "active": true,
       "rating": 4.8,
       "reviewCount": 27,
-      "new7": 1,
+      "new7": 0,
       "new30": 1,
-      "new90": 3,
+      "new90": 2,
       "below5_7": 0,
       "below5_30": 0,
       "below5_90": 0,
@@ -1251,9 +1251,9 @@
       "low30": 0,
       "low90": 0,
       "lowNo": 0,
-      "noReply7": 1,
+      "noReply7": 0,
       "noReply30": 1,
-      "noReply90": 3,
+      "noReply90": 2,
       "undatedReviews": 0,
       "futureDatedReviews": 0,
       "periodBasis": "publication-only-v1",
@@ -1261,7 +1261,7 @@
       "freshnessStatus": "recent",
       "freshnessVerified": true,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 6,
+      "lastReviewAgeDays": 7,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1326,7 +1326,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1006,
+      "lastReviewAgeDays": 1007,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1392,7 +1392,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 773,
+      "lastReviewAgeDays": 774,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1458,7 +1458,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 2507,
+      "lastReviewAgeDays": 2508,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1524,7 +1524,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1116,
+      "lastReviewAgeDays": 1117,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1590,7 +1590,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 605,
+      "lastReviewAgeDays": 606,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1656,7 +1656,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1102,
+      "lastReviewAgeDays": 1103,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1722,7 +1722,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 620,
+      "lastReviewAgeDays": 621,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1788,7 +1788,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1103,
+      "lastReviewAgeDays": 1104,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1853,7 +1853,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1203,
+      "lastReviewAgeDays": 1204,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1918,7 +1918,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 336,
+      "lastReviewAgeDays": 337,
       "trend7": {
         "available": false,
         "days": 7,
@@ -1984,7 +1984,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1173,
+      "lastReviewAgeDays": 1174,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2050,7 +2050,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 344,
+      "lastReviewAgeDays": 345,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2115,7 +2115,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 165,
+      "lastReviewAgeDays": 166,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2180,7 +2180,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 138,
+      "lastReviewAgeDays": 139,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2246,7 +2246,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 2309,
+      "lastReviewAgeDays": 2310,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2311,7 +2311,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 586,
+      "lastReviewAgeDays": 587,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2377,7 +2377,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 573,
+      "lastReviewAgeDays": 574,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2443,7 +2443,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1209,
+      "lastReviewAgeDays": 1210,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2509,7 +2509,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1636,
+      "lastReviewAgeDays": 1637,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2575,7 +2575,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 861,
+      "lastReviewAgeDays": 862,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2641,7 +2641,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1645,
+      "lastReviewAgeDays": 1646,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2707,7 +2707,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1132,
+      "lastReviewAgeDays": 1133,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2773,7 +2773,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 2450,
+      "lastReviewAgeDays": 2451,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2839,7 +2839,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1344,
+      "lastReviewAgeDays": 1345,
       "trend7": {
         "available": false,
         "days": 7,
@@ -2904,7 +2904,7 @@
       "freshnessStatus": "silent",
       "freshnessVerified": false,
       "lastReviewDateSource": "published",
-      "lastReviewAgeDays": 1436,
+      "lastReviewAgeDays": 1437,
       "trend7": {
         "available": false,
         "days": 7,
