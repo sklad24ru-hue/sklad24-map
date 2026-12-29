@@ -1,6 +1,6 @@
 {
   "schema": "review-map-6",
-  "generatedAt": "2026-12-29T07:45:20.652Z",
+  "generatedAt": "2026-12-29T16:00:28.081Z",
   "analyticsReady": true,
   "target": 4.8,
   "points": [
@@ -2951,7 +2951,7 @@
     "mapped": 45,
     "missing": 1,
     "below": 30,
-    "attention": 43
+    "attention": 42
   },
   "enabled": true,
   "version": "5.33",
