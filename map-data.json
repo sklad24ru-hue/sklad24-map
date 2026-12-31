@@ -1,6 +1,6 @@
 {
   "schema": "review-map-6",
-  "generatedAt": "2026-12-31T03:37:33.342Z",
+  "generatedAt": "2026-12-31T11:39:12.959Z",
   "analyticsReady": true,
   "target": 4.8,
   "points": [
@@ -1390,7 +1390,7 @@
       "periodBasis": "publication-only-v1",
       "lastReviewDay": "2026-12-23",
       "freshnessStatus": "recent",
-      "freshnessVerified": false,
+      "freshnessVerified": true,
       "lastReviewDateSource": "published",
       "lastReviewAgeDays": 8,
       "trend7": {
